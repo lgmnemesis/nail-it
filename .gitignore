@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+
+# Local app data. The folder stays; the database and uploads do not.
+data/**
+!data/.gitkeep
+.vercel
+.env*
+!.env.example

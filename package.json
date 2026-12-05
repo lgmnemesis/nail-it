@@ -1,0 +1,44 @@
+{
+  "name": "nailit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stake a practice challenge, invite backers, and nail the proof.",
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "test": "vitest run",
+    "migrate": "node --conditions=react-server --import tsx src/adapters/cli.ts migrate",
+    "seed": "node --conditions=react-server --import tsx src/adapters/cli.ts seed",
+    "go": "bash run.sh",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.2.8",
+    "@fontsource/outfit": "^5.2.8",
+    "@neondatabase/serverless": "^1.2.0",
+    "next": "^15.5.6",
+    "pg": "^8.23.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "server-only": "^0.0.1"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^12.4.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.5.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true,
+    "esbuild@0.28.2": true
+  }
+}
